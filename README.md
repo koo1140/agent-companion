@@ -1,5 +1,7 @@
 # Companion 🤝
 
+![Two robots sitting on a glowing terminal — an agent and its companion](assets/banner.png)
+
 **Your AI agents are lonely. Get yours a companion — a productive one.**
 
 Companion lets any AI agent call *another* AI — any provider, any model,
